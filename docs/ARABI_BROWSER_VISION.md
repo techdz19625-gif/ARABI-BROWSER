@@ -841,6 +841,67 @@ Product differentiation must remain maintainable over time.
 The project should prioritize durable architectural strengths and meaningful user benefits over temporary visual trends or unnecessary feature expansion.
 
 15. Business and Sustainability Vision
+
+ARABI BROWSER must pursue a sustainable business model that preserves its independence, privacy principles, performance objectives, and mandatory user protections.
+
+Commercial sustainability must support long-term product development without compromising the browser's identity.
+
+15.1 Core Product Availability
+
+The essential browser experience must remain available without requiring a paid subscription.
+
+Core browsing functionality, fundamental privacy protections, tracking protection, and mandatory pornographic content blocking must not be restricted to paying users.
+
+15.2 Privacy-Respecting Monetization
+
+The project may explore optional revenue sources that do not depend on collecting, selling, or commercially exploiting personal browsing information.
+
+Potential options include:
+
+- Optional cloud synchronization services.
+- Advanced customization services.
+- Additional convenience features.
+- Other clearly defined optional services.
+
+Every proposed revenue source must undergo privacy, security, performance, and feasibility review.
+
+15.3 No Advertising-Based Business Model
+
+ARABI BROWSER must not depend on commercial advertising, sponsored placements, behavioral advertising, or the sale of browsing-related personal information.
+
+Its business model must remain consistent with its advertisement-free product identity.
+
+15.4 Optional Paid Services
+
+Paid services, if introduced, must provide additional value without weakening the free browser experience.
+
+Payment must never be required to retain essential privacy, security, or mandatory content protection.
+
+15.5 Operational Sustainability
+
+The project must evaluate the long-term costs of:
+
+- Development and maintenance.
+- Security updates.
+- Content-classification sources.
+- Infrastructure and optional cloud services.
+- Platform compatibility.
+- Testing and quality assurance.
+
+Service commitments must not exceed the project's actual operational capabilities.
+
+15.6 Transparent Commercial Practices
+
+Any future paid service must have clearly documented pricing, functionality, limitations, data handling, and cancellation conditions.
+
+Commercial decisions must not silently change the browser's established privacy or protection requirements.
+
+15.7 Business Model Approval
+
+No monetization mechanism is considered approved solely because it appears in this vision document.
+
+Each proposal requires separate feasibility assessment, risk evaluation, and appropriate project approval.
+
 16. Long-Term Product Direction
 17. Project Boundaries
 18. Success Criteria
