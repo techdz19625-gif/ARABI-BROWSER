@@ -1014,5 +1014,79 @@ Mentioning a capability, service, platform, or future direction in this document
 All implementation work must follow the project's separate requirements, architecture, governance, and approval processes.
 
 18. Success Criteria
+
+The success of ARABI BROWSER must be evaluated through documented requirements, measurable quality indicators, and verifiable evidence.
+
+Product success must not be determined by feature quantity or marketing claims alone.
+
+18.1 Privacy Success
+
+Privacy objectives must be evaluated through:
+
+- Verification of data-minimization practices.
+- Inspection of unnecessary external communications.
+- Review of local data storage and retention.
+- Testing of tracking-protection behavior.
+- Verification of documented privacy controls.
+
+18.2 Performance Success
+
+Performance objectives must be evaluated through:
+
+- Memory consumption under representative workloads.
+- CPU utilization during browsing.
+- Startup and navigation responsiveness.
+- Battery impact where measurable.
+- Background activity.
+- Stability across different hardware capabilities.
+
+18.3 Visual Quality Success
+
+Visual quality must be evaluated through:
+
+- Consistent interface behavior.
+- Readability and accessibility.
+- Rendering stability.
+- Appropriate adaptation to hardware capabilities.
+- Efficient use of visual effects and animations.
+
+18.4 Protection Success
+
+Content-protection objectives must be evaluated through:
+
+- Documented classification-source quality.
+- Testing of blocking behavior.
+- Assessment of false positives and false negatives.
+- Verification of protection consistency across supported platforms.
+- Review of known limitations and protection gaps.
+
+No protection system may be considered perfect solely because it passes a limited test set.
+
+18.5 Reliability Success
+
+Reliability must be evaluated through:
+
+- Stability during normal browsing.
+- Correct handling of tabs and navigation.
+- Predictable application lifecycle behavior.
+- Recovery from failures where applicable.
+- Compatibility with supported platform environments.
+
+18.6 Cross-Platform Success
+
+Android and Windows must preserve the same fundamental product principles while meeting their respective platform requirements.
+
+Differences must be documented and justified.
+
+18.7 Project Sustainability Success
+
+The project must demonstrate that its development, maintenance, security updates, and optional services can be supported by available resources.
+
+18.8 Evidence and Acceptance
+
+Every success criterion must have an appropriate validation method and recorded result.
+
+Targets, thresholds, and acceptance conditions must be established in the relevant requirements and validation documents rather than invented in this vision document.
+
 19. Risks and Strategic Constraints
 20. Document Governance and Approval
