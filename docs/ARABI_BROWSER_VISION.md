@@ -379,6 +379,85 @@ Validation should examine network activity, local storage, data retention, third
 No privacy guarantee may be published without sufficient technical evidence.
 
 8. Performance-First Vision
+
+Performance is a fundamental engineering requirement of ARABI BROWSER.
+
+The browser must deliver responsive and reliable browsing experiences while using system resources efficiently across different hardware capabilities.
+
+8.1 Resource Efficiency
+
+The browser must consider the efficient use of:
+
+- RAM and memory allocation.
+- CPU utilization.
+- Battery consumption.
+- GPU resources.
+- Storage space.
+- Background processing.
+
+Resource usage must be evaluated across realistic browsing workloads rather than isolated operations.
+
+8.2 Responsive User Experience
+
+The browser should prioritize responsiveness throughout its primary interactions, including:
+
+- Application startup.
+- Opening and switching tabs.
+- Page navigation.
+- Scrolling and interaction.
+- Interface transitions.
+- Returning to previously opened pages.
+
+Performance optimization must not compromise browsing correctness, security, or reliability.
+
+8.3 Adaptive Performance
+
+ARABI BROWSER must adapt its resource usage and visual complexity to the capabilities and current operating conditions of the device.
+
+Adaptive behavior may include:
+
+- Reducing expensive visual effects when necessary.
+- Limiting unnecessary background activity.
+- Managing inactive tabs efficiently.
+- Avoiding redundant processing.
+- Applying platform-appropriate resource management.
+
+Adaptive optimization must preserve essential functionality and must not silently weaken privacy or mandatory protection.
+
+8.4 Lightweight Visual Architecture
+
+Visual effects, animations, transparency, and layered materials must be implemented with resource efficiency as a primary consideration.
+
+The browser must support graceful visual degradation when hardware capabilities or system conditions cannot sustain advanced effects.
+
+8.5 Platform-Aware Optimization
+
+Android and Windows have different resource-management models and application lifecycles.
+
+Each platform must use appropriate native capabilities and optimization strategies while preserving the same fundamental performance objectives.
+
+8.6 Performance Measurement
+
+Performance claims must be supported by repeatable testing.
+
+Validation should consider:
+
+- Startup behavior.
+- Memory consumption.
+- CPU utilization.
+- Battery impact where measurable.
+- Navigation responsiveness.
+- Scrolling stability.
+- Background resource consumption.
+
+Results must identify the tested device, operating system, workload, and testing conditions.
+
+8.7 Performance Without Architectural Compromise
+
+Performance improvements must not introduce unnecessary complexity, duplicate background services, excessive monitoring, or weakened security and privacy protections.
+
+The project must prioritize sustainable efficiency over unsupported performance claims or isolated benchmark results.
+
 9. Luxury Design Philosophy
 10. Ethical Browsing and Content Protection
 11. Target Platforms and Users
