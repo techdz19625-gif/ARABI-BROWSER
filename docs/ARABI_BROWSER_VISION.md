@@ -725,6 +725,75 @@ New features must provide meaningful user value.
 The project should prioritize reliability, usability, privacy, and performance over unnecessary feature expansion.
 
 13. High-Level Product Capabilities
+
+ARABI BROWSER is expected to provide a coherent set of browsing capabilities that support its product vision.
+
+This section defines the capabilities at a high level without authorizing implementation or prescribing final technical solutions.
+
+13.1 Core Browsing
+
+The browser should support essential browsing functionality, including:
+
+- Web navigation.
+- Tab management.
+- Bookmarks.
+- Browsing history management.
+- Downloads.
+- Search integration.
+- Basic page controls.
+
+13.2 Privacy and Security
+
+The browser should provide integrated privacy and security capabilities, including:
+
+- Tracking protection.
+- Privacy-conscious browsing settings.
+- Private browsing sessions.
+- Website permission management.
+- Secure connection awareness.
+- Transparent data-handling behavior.
+
+13.3 Mandatory Content Protection
+
+The browser must include its mandatory pornographic content protection system.
+
+Its classification sources, enforcement behavior, limitations, and maintenance requirements must be documented independently.
+
+13.4 Performance Management
+
+The browser should manage resources efficiently through appropriate platform capabilities and carefully evaluated optimization strategies.
+
+Potential areas include memory management, background activity, tab lifecycle management, and adaptive visual rendering.
+
+13.5 Visual Customization
+
+The browser should provide a coherent visual experience with appropriate appearance preferences.
+
+Customization must preserve accessibility, interface consistency, performance, and the mandatory protection requirements.
+
+13.6 Cross-Platform Capabilities
+
+Core product capabilities should be available consistently across Android and Windows where technically appropriate.
+
+Differences in platform capabilities must be documented rather than hidden behind unsupported consistency claims.
+
+13.7 Future Optional Services
+
+Potential future services may include:
+
+- Optional synchronization.
+- Additional customization.
+- Privacy-respecting cloud services.
+- Advanced user convenience features.
+
+Such services must remain optional and undergo separate feasibility, privacy, security, performance, and sustainability reviews.
+
+13.8 Capability Approval Boundary
+
+The capabilities listed in this section represent product direction, not a finalized implementation specification.
+
+Each capability requires further requirements definition, architectural evaluation, and appropriate approval before implementation.
+
 14. Product Differentiation
 15. Business and Sustainability Vision
 16. Long-Term Product Direction
