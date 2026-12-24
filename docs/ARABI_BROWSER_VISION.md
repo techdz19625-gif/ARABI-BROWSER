@@ -255,6 +255,55 @@ ARABI BROWSER must maintain its own product identity and must not depend on visu
 Changes to the interface, architecture, commercial model, or feature set must preserve the product's established identity and fundamental principles.
 
 6. Core Product Pillars
+
+ARABI BROWSER is built around five primary product pillars.
+
+These pillars define the product's identity, establish development priorities, and provide a consistent framework for evaluating architectural and implementation decisions.
+
+6.1 Privacy First
+
+Privacy is a fundamental architectural requirement.
+
+The browser must minimize unnecessary data collection, restrict unwanted tracking, protect browsing information, and provide transparent data-handling practices.
+
+6.2 Performance First
+
+Performance is a continuous engineering requirement.
+
+The browser must optimize memory consumption, CPU utilization, battery usage, startup time, navigation responsiveness, and background activity across different hardware capabilities.
+
+6.3 Luxury Without Performance Sacrifice
+
+Visual quality must remain a defining characteristic of the product without introducing unnecessary resource consumption.
+
+The browser must use adaptive rendering, controlled visual effects, efficient animations, and hardware-aware presentation strategies.
+
+6.4 Ethical Browsing and Mandatory Protection
+
+The browser must provide an advertisement-free product experience and enforce mandatory protection against pornographic content.
+
+These protections must remain part of the browser's core identity and must not be offered as removable premium features.
+
+6.5 Reliability and Cross-Platform Consistency
+
+The browser must maintain predictable behavior, stable functionality, and consistent product principles across Android and Windows.
+
+Platform-specific implementations may differ where necessary, but they must preserve the same fundamental product requirements.
+
+6.6 Pillar Priority and Decision Authority
+
+The five pillars must guide product planning and technical decisions.
+
+No feature, commercial requirement, visual enhancement, or platform-specific optimization may silently weaken the established privacy, performance, ethical protection, or reliability requirements.
+
+When requirements conflict, the project must document the conflict, evaluate its impact, and obtain appropriate architectural review before proceeding.
+
+6.7 Measurable Pillar Validation
+
+Each pillar must have documented validation criteria.
+
+Product claims related to privacy, performance, visual efficiency, protection effectiveness, and reliability must be supported by appropriate testing and evidence.
+
 7. Privacy-First Vision
 8. Performance-First Vision
 9. Luxury Design Philosophy
