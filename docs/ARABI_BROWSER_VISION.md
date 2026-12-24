@@ -196,6 +196,64 @@ Architectural decisions must support controlled evolution, dependency maintenanc
 New features and commercial decisions must remain consistent with the fundamental identity of ARABI BROWSER.
 
 5. Product Identity
+
+ARABI BROWSER is an independent digital product with a distinctive identity that combines technological refinement, visual luxury, privacy awareness, performance efficiency, and ethical browsing.
+
+Its identity must remain consistent across Android and Windows while adapting appropriately to the interaction patterns and technical capabilities of each platform.
+
+5.1 Product Name
+
+Official Name: ARABI BROWSER
+
+The official product name must be used consistently across documentation, interface elements, repositories, product communications, and future releases.
+
+5.2 Brand Personality
+
+ARABI BROWSER must communicate the following qualities:
+
+- Refined
+- Modern
+- Minimal
+- Confident
+- Private
+- Efficient
+- Reliable
+- Technologically advanced
+
+5.3 Product Character
+
+The browser must express luxury through carefully controlled visual details rather than excessive decoration.
+
+Its visual character should combine:
+
+- Crystal and glass-inspired materials.
+- Subtle metallic accents.
+- Controlled transparency and depth.
+- Balanced typography.
+- Soft and purposeful motion.
+- Clear visual hierarchy.
+- Consistent interaction patterns.
+
+5.4 Product Design Identity
+
+The product must maintain a unified design language across supported platforms.
+
+The design identity must support light, dark, and mixed appearance directions while respecting platform usability and accessibility requirements.
+
+5.5 Product Slogan
+
+Privacy. Performance. Luxury.
+
+This slogan represents the three primary product qualities and must guide the overall presentation of ARABI BROWSER.
+
+5.6 Brand Independence
+
+ARABI BROWSER must maintain its own product identity and must not depend on visual imitation of another browser or operating-system brand.
+
+5.7 Identity Consistency
+
+Changes to the interface, architecture, commercial model, or feature set must preserve the product's established identity and fundamental principles.
+
 6. Core Product Pillars
 7. Privacy-First Vision
 8. Performance-First Vision
