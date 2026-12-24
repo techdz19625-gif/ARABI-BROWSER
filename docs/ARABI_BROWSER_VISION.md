@@ -795,6 +795,51 @@ The capabilities listed in this section represent product direction, not a final
 Each capability requires further requirements definition, architectural evaluation, and appropriate approval before implementation.
 
 14. Product Differentiation
+
+ARABI BROWSER aims to establish a distinctive position through the integration of privacy, performance, mandatory content protection, and refined visual design.
+
+Its differentiation must be based on verifiable product characteristics rather than unsupported marketing claims.
+
+14.1 Privacy as a Core Foundation
+
+Privacy must influence architectural decisions, default behavior, data handling, and feature evaluation.
+
+It must not depend on optional subscriptions or advertising-based business models.
+
+14.2 Performance-Conscious Luxury
+
+The browser must combine a distinctive visual identity with efficient resource usage.
+
+Advanced visual effects must adapt to hardware capabilities rather than impose unnecessary costs on everyday browsing.
+
+14.3 Mandatory Ethical Protection
+
+Mandatory pornographic content protection must remain part of the core product experience.
+
+It must not be removed from the free version or converted into an optional paid feature.
+
+14.4 Advertisement-Free Identity
+
+The browser must not rely on commercial advertisements, sponsored placements, or behavioral advertising to sustain its business model.
+
+14.5 Independent Product Identity
+
+ARABI BROWSER must maintain its own product identity, interface principles, documentation, and architectural direction.
+
+It may integrate with future ARABI ecosystem products without becoming dependent on them for its fundamental operation.
+
+14.6 Evidence-Based Differentiation
+
+All claims about privacy, performance, protection effectiveness, reliability, and usability must be supported by appropriate evidence.
+
+The project must not claim superiority over competing browsers without fair and documented comparisons.
+
+14.7 Sustainable Differentiation
+
+Product differentiation must remain maintainable over time.
+
+The project should prioritize durable architectural strengths and meaningful user benefits over temporary visual trends or unnecessary feature expansion.
+
 15. Business and Sustainability Vision
 16. Long-Term Product Direction
 17. Project Boundaries
