@@ -1089,4 +1089,69 @@ Every success criterion must have an appropriate validation method and recorded 
 Targets, thresholds, and acceptance conditions must be established in the relevant requirements and validation documents rather than invented in this vision document.
 
 19. Risks and Strategic Constraints
+
+ARABI BROWSER must identify and evaluate strategic risks that could affect its feasibility, product quality, independence, or long-term sustainability.
+
+Risk management must begin during documentation and architecture planning rather than after implementation.
+
+19.1 Technical Feasibility
+
+The project depends on selecting and integrating an established web engine.
+
+Engine compatibility, licensing, platform support, maintenance requirements, and available development resources must be evaluated before implementation decisions are finalized.
+
+19.2 Limited Development Resources
+
+The project must account for limitations in available hardware, development capacity, testing environments, and operational resources.
+
+The roadmap must remain realistic and must not assume access to infrastructure that has not been secured.
+
+19.3 Privacy and Security Risks
+
+External dependencies, network communications, synchronization services, and data-processing features may introduce privacy and security risks.
+
+These risks must be documented and evaluated before the affected capabilities are approved.
+
+19.4 Performance Risks
+
+Advanced visual effects, background operations, excessive functionality, and inefficient dependencies may increase resource consumption.
+
+Performance costs must be evaluated throughout architecture planning and implementation.
+
+19.5 Content-Protection Limitations
+
+Content classification and blocking mechanisms may produce incorrect results or fail to identify some content.
+
+The project must document these limitations and establish appropriate maintenance, review, and validation processes.
+
+19.6 Cross-Platform Complexity
+
+Maintaining Android and Windows versions may introduce differences in lifecycle behavior, platform APIs, security mechanisms, and resource management.
+
+The architecture must distinguish shared product requirements from platform-specific implementation responsibilities.
+
+19.7 Maintenance and Dependency Risks
+
+The project must consider dependency updates, security vulnerabilities, licensing changes, engine maintenance, and long-term compatibility.
+
+No critical dependency should be adopted without an appropriate maintenance and risk assessment.
+
+19.8 Commercial and Operational Risks
+
+Optional paid services may introduce infrastructure costs, legal obligations, operational complexity, and additional privacy responsibilities.
+
+No service should be introduced without a realistic sustainability assessment.
+
+19.9 Strategic Constraint Priority
+
+When a proposed feature or business decision conflicts with privacy, performance, mandatory protection, security, or available resources, the conflict must be documented and reviewed.
+
+Project expansion must never be justified by ambition alone.
+
+19.10 Risk Review
+
+Identified risks must be maintained in appropriate project risk documentation.
+
+Risk status, mitigation decisions, unresolved limitations, and approval requirements must remain traceable.
+
 20. Document Governance and Approval
