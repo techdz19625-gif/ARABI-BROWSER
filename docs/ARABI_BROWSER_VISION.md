@@ -903,6 +903,61 @@ No monetization mechanism is considered approved solely because it appears in th
 Each proposal requires separate feasibility assessment, risk evaluation, and appropriate project approval.
 
 16. Long-Term Product Direction
+
+ARABI BROWSER is intended to evolve into a mature, reliable, and independently maintained cross-platform browser.
+
+Its long-term development must remain guided by the established product vision and architectural principles.
+
+16.1 Product Maturity
+
+The project should progressively improve:
+
+- Browsing reliability.
+- Privacy protection.
+- Security maintenance.
+- Resource efficiency.
+- Visual consistency.
+- Accessibility.
+- Cross-platform compatibility.
+
+Improvements must be based on verified requirements and measurable results.
+
+16.2 Continuous Privacy and Security Improvement
+
+Privacy and security mechanisms must be reviewed and maintained throughout the product lifecycle.
+
+The project should establish sustainable processes for reviewing dependencies, addressing vulnerabilities, maintaining protection sources, and evaluating new privacy risks.
+
+16.3 Progressive Platform Development
+
+Android and Windows remain the initial platform priorities.
+
+Future platform expansion may be considered when sufficient technical, operational, and maintenance capacity exists.
+
+16.4 ARABI Ecosystem Integration
+
+ARABI BROWSER may eventually integrate with other products in the ARABI ecosystem.
+
+Such integration must remain optional where appropriate and must not compromise the browser's independent identity, essential functionality, or privacy principles.
+
+16.5 Optional Service Evolution
+
+Additional services may be introduced when they provide meaningful user value and can be maintained sustainably.
+
+Every new service must undergo documented privacy, security, performance, and operational evaluation.
+
+16.6 Long-Term Maintainability
+
+The project should favor maintainable architecture, documented decisions, controlled dependencies, and sustainable release practices.
+
+Long-term growth must not create unnecessary architectural complexity or weaken established product requirements.
+
+16.7 Evidence-Based Evolution
+
+The product roadmap must evolve through user feedback, technical evaluation, testing results, and documented architectural review.
+
+Future ambitions must remain distinguishable from approved capabilities and implemented functionality.
+
 17. Project Boundaries
 18. Success Criteria
 19. Risks and Strategic Constraints
