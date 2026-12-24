@@ -526,6 +526,76 @@ Visual quality must be evaluated on different screen sizes, display densities, h
 The project must verify that visual enhancements remain efficient and do not create unnecessary performance costs.
 
 10. Ethical Browsing and Content Protection
+
+ARABI BROWSER must provide a browsing environment aligned with its established ethical principles and user-protection requirements.
+
+Content protection is a mandatory part of the browser's core architecture and must not be treated as an optional premium feature.
+
+10.1 Mandatory Pornographic Content Blocking
+
+The browser must include built-in protection designed to block access to websites and content classified as pornographic.
+
+This protection must:
+
+- Be enabled by default.
+- Remain active as a mandatory browser requirement.
+- Apply consistently across supported platforms.
+- Avoid providing a normal user-facing option to disable it.
+- Be maintained through documented classification and update mechanisms.
+
+10.2 Protection Architecture
+
+The protection system should use maintainable and reviewable mechanisms, such as:
+
+- Trusted content-classification sources.
+- Domain and URL classification.
+- Safe-search integration where supported.
+- Appropriate blocking responses.
+- Protection against known bypass paths within the browser's supported architecture.
+
+The selected mechanisms must be evaluated for privacy, reliability, performance, and platform compatibility.
+
+10.3 Classification Limitations
+
+No classification system can guarantee perfect detection of every website or individual content item.
+
+The project must explicitly document:
+
+- Potential false positives.
+- Potential false negatives.
+- Classification-source limitations.
+- Update delays.
+- Platform-specific restrictions.
+- Known protection gaps.
+
+Protection effectiveness must be measured through documented testing rather than assumed.
+
+10.4 Incorrect Blocking Review
+
+The browser should provide a clear process for reporting incorrectly blocked websites.
+
+Reports must be handled through a documented review process that protects user privacy and avoids unnecessary collection of browsing information.
+
+10.5 Advertisement-Free Product Experience
+
+ARABI BROWSER must not contain its own commercial advertising system, sponsored interface placements, or advertising-based monetization mechanisms.
+
+The browser should also provide protection against known intrusive advertising and tracking sources where technically and legally appropriate.
+
+Advertising protection must be designed with compatibility and privacy considerations in mind.
+
+10.6 Protection Integrity
+
+Mandatory content protection must not be weakened to support commercial objectives, premium subscriptions, customization options, or performance shortcuts.
+
+Any architectural change affecting protection behavior must undergo documented review and validation.
+
+10.7 Protection Transparency
+
+The project must clearly explain the scope, limitations, and behavior of its protection mechanisms.
+
+The browser must not claim complete protection, perfect classification, or guaranteed blocking effectiveness without sufficient evidence.
+
 11. Target Platforms and Users
 12. Product Experience Principles
 13. High-Level Product Capabilities
