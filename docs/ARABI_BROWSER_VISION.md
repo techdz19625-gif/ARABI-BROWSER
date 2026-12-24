@@ -459,6 +459,72 @@ Performance improvements must not introduce unnecessary complexity, duplicate ba
 The project must prioritize sustainable efficiency over unsupported performance claims or isolated benchmark results.
 
 9. Luxury Design Philosophy
+
+Luxury is a defining part of ARABI BROWSER's product identity.
+
+The browser must deliver a refined, modern, and visually distinctive experience without compromising responsiveness, accessibility, reliability, or resource efficiency.
+
+9.1 Visual Identity
+
+The visual language should be based on a coherent combination of:
+
+- Refined geometry and balanced proportions.
+- Carefully controlled transparency.
+- Glass-inspired surfaces and layered depth.
+- Subtle material transitions.
+- Clear typography and visual hierarchy.
+- Consistent spacing and component behavior.
+
+These elements must form an original product identity rather than imitate another browser or operating system.
+
+9.2 Adaptive Visual Materials
+
+Visual materials must adapt to device capabilities and operating conditions.
+
+The browser may adjust blur, transparency, shadows, layering, and other rendering effects to preserve a smooth experience.
+
+Essential interface clarity and usability must remain consistent when advanced effects are reduced or unavailable.
+
+9.3 Motion Philosophy
+
+Animations should communicate meaningful interface changes and improve interaction clarity.
+
+Motion must be:
+
+- Purposeful rather than decorative by default.
+- Short and responsive.
+- Interruptible when necessary.
+- Consistent across related interactions.
+- Adapted to device capabilities and accessibility settings.
+
+Unnecessary continuous animations and expensive rendering effects should be avoided.
+
+9.4 Light, Dark, and Adaptive Appearance
+
+The browser should support coherent light and dark appearances, with carefully designed mixed or adaptive presentation where appropriate.
+
+Appearance choices must preserve readability, contrast, and component consistency.
+
+Automatic adaptation must respect explicit user preferences and applicable platform settings.
+
+9.5 Component Consistency
+
+All interface components must follow shared design principles, including typography, spacing, geometry, materials, interaction states, and accessibility behavior.
+
+The browser must avoid fragmented visual styles and inconsistent platform-specific experiences.
+
+9.6 Accessibility and Usability
+
+Luxury must never reduce accessibility.
+
+The interface must consider readable text, sufficient contrast, scalable presentation, clear interaction feedback, keyboard navigation where applicable, and reduced-motion preferences.
+
+9.7 Visual Quality Validation
+
+Visual quality must be evaluated on different screen sizes, display densities, hardware capabilities, and operating systems.
+
+The project must verify that visual enhancements remain efficient and do not create unnecessary performance costs.
+
 10. Ethical Browsing and Content Protection
 11. Target Platforms and Users
 12. Product Experience Principles
