@@ -134,6 +134,67 @@ The project will pursue this mission through the following commitments:
 - Maintain long-term security and compatibility.
 
 4. Core Philosophy
+
+ARABI BROWSER is governed by a set of fundamental principles that guide product decisions, architectural design, implementation priorities, and long-term development.
+
+These principles establish the boundaries within which the browser must evolve.
+
+4.1 Privacy Is a Foundation
+
+Privacy must be considered from the earliest architectural decisions rather than introduced as an optional feature after implementation.
+
+Data collection, processing, storage, and external communication must be minimized and justified by genuine functionality requirements.
+
+4.2 Performance Is a Continuous Requirement
+
+Performance must be considered throughout the product lifecycle.
+
+Every major feature, visual effect, background operation, and architectural component must be evaluated for its impact on memory, CPU, battery consumption, responsiveness, and stability.
+
+4.3 Luxury Must Not Compromise Performance
+
+The product must deliver a refined visual experience without unnecessary resource consumption.
+
+Visual complexity must adapt to hardware capabilities while preserving the essential visual identity of ARABI BROWSER.
+
+4.4 Security Must Be Built Into the Architecture
+
+Security must influence component boundaries, browser-engine integration, permissions, data handling, content protection, and update mechanisms.
+
+Security must not depend solely on interface-level controls.
+
+4.5 Ethical Protection Is Mandatory
+
+Pornographic-content protection is a permanent product requirement and must not be exposed as a user-disableable setting.
+
+The browser must not integrate commercial advertising systems.
+
+4.6 User Control and Transparency
+
+Users must understand important browser behaviors, permissions, privacy decisions, and data-handling practices.
+
+Automatic behavior must remain predictable and must not silently weaken established privacy or security protections.
+
+4.7 Simplicity Over Unnecessary Complexity
+
+The project must avoid unnecessary services, dependencies, background processes, duplicated functionality, and architectural layers.
+
+Every component must have a clearly defined responsibility.
+
+4.8 Measurable Quality Over Marketing Claims
+
+Performance, privacy, security, compatibility, and reliability claims must be supported by documented validation methods and reproducible evidence.
+
+Unverified capabilities must never be presented as established product achievements.
+
+4.9 Maintainability and Long-Term Reliability
+
+Architectural decisions must support controlled evolution, dependency maintenance, security updates, and platform compatibility.
+
+4.10 No Compromise on Core Identity
+
+New features and commercial decisions must remain consistent with the fundamental identity of ARABI BROWSER.
+
 5. Product Identity
 6. Core Product Pillars
 7. Privacy-First Vision
