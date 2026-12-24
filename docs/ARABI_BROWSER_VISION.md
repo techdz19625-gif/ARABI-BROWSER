@@ -959,6 +959,60 @@ The product roadmap must evolve through user feedback, technical evaluation, tes
 Future ambitions must remain distinguishable from approved capabilities and implemented functionality.
 
 17. Project Boundaries
+
+This section establishes the boundaries of ARABI BROWSER to prevent uncontrolled scope expansion and distinguish approved product direction from future possibilities.
+
+17.1 Initial Project Scope
+
+The initial project scope includes:
+
+- An independent browser for Android and Windows.
+- Integration with an established and maintained web engine.
+- A privacy-first product architecture.
+- Performance-conscious resource management.
+- A distinctive and adaptive visual identity.
+- Mandatory pornographic content protection.
+- An advertisement-free product experience.
+- Essential everyday browsing capabilities.
+
+17.2 Explicitly Excluded from Initial Scope
+
+The following are not part of the initial project scope:
+
+- Building a new web rendering engine from scratch.
+- Developing a new operating system.
+- Replacing Android or Windows system components.
+- Creating an independent search engine.
+- Operating a commercial advertising network.
+- Selling or commercially exploiting personal browsing data.
+- Requiring paid subscriptions for essential browsing protection.
+- Supporting additional platforms without separate approval.
+
+17.3 Engine Independence and Responsibility
+
+ARABI BROWSER will rely on an established web engine rather than attempting to implement browser rendering and web standards independently.
+
+The selected engine, its licensing conditions, update process, security responsibilities, and platform compatibility must be evaluated during architecture planning.
+
+17.4 Scope Expansion Control
+
+Any proposal to expand the project beyond its initial scope must include:
+
+- A clear justification.
+- Expected user value.
+- Technical feasibility.
+- Privacy and security impact.
+- Performance impact.
+- Maintenance requirements.
+- Required resources.
+- Approval status.
+
+17.5 Capability and Approval Distinction
+
+Mentioning a capability, service, platform, or future direction in this document does not constitute implementation authorization.
+
+All implementation work must follow the project's separate requirements, architecture, governance, and approval processes.
+
 18. Success Criteria
 19. Risks and Strategic Constraints
 20. Document Governance and Approval
