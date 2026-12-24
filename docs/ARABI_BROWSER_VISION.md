@@ -669,6 +669,61 @@ Support for additional platforms must be considered separately through documente
 No additional platform is considered approved solely because the architecture may eventually support it.
 
 12. Product Experience Principles
+
+ARABI BROWSER must provide a coherent, predictable, and efficient browsing experience.
+
+Every interaction should support the product's fundamental priorities while minimizing unnecessary complexity.
+
+12.1 Simplicity and Clarity
+
+The interface must make essential browsing functions easy to understand and access.
+
+The browser should avoid unnecessary menus, confusing navigation structures, and excessive interface elements.
+
+12.2 User Control and Transparency
+
+Users should understand the browser's important behaviors, settings, and privacy-related operations.
+
+Settings must use clear descriptions and predictable behavior.
+
+Mandatory protections must be distinguished from optional preferences.
+
+12.3 Consistent Interaction
+
+Core interactions must remain consistent across the browser.
+
+Navigation, tabs, downloads, settings, permissions, and browsing controls should follow coherent interaction patterns.
+
+12.4 Responsive Feedback
+
+The interface must provide appropriate feedback when users interact with controls or when the browser performs important operations.
+
+Feedback should be immediate where practical and must not introduce unnecessary visual or computational overhead.
+
+12.5 Graceful Degradation
+
+When a device cannot support advanced visual effects or optional capabilities efficiently, the browser must preserve essential functionality and usability.
+
+Reduced visual complexity must not result in a fragmented or broken interface.
+
+12.6 Accessibility by Design
+
+Accessibility must be considered throughout interface planning and implementation rather than added as a final adjustment.
+
+The browser should support appropriate text scaling, contrast, keyboard interaction, screen-reader compatibility, and reduced-motion preferences across supported platforms.
+
+12.7 Predictable Behavior
+
+The browser must avoid unexpected changes to user preferences, browsing behavior, protection settings, or stored information.
+
+Automatic behaviors must have documented purposes and clearly defined boundaries.
+
+12.8 Quality Before Feature Quantity
+
+New features must provide meaningful user value.
+
+The project should prioritize reliability, usability, privacy, and performance over unnecessary feature expansion.
+
 13. High-Level Product Capabilities
 14. Product Differentiation
 15. Business and Sustainability Vision
