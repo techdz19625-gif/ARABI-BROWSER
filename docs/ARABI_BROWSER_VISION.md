@@ -597,6 +597,77 @@ The project must clearly explain the scope, limitations, and behavior of its pro
 The browser must not claim complete protection, perfect classification, or guaranteed blocking effectiveness without sufficient evidence.
 
 11. Target Platforms and Users
+
+ARABI BROWSER is an independent cross-platform browser initially targeting Android and Windows.
+
+The product must maintain a unified identity and consistent fundamental requirements while respecting the technical characteristics of each platform.
+
+11.1 Android Platform
+
+The Android version must provide a native-feeling browsing experience while respecting Android application lifecycle, security, storage, and resource-management models.
+
+The implementation should prioritize:
+
+- Efficient operation on devices with different hardware capabilities.
+- Touch-friendly navigation and interface components.
+- Responsible memory and battery usage.
+- Android-compatible privacy and security mechanisms.
+- Adaptation to different screen sizes and densities.
+
+11.2 Windows Platform
+
+The Windows version must provide a desktop-oriented browsing experience while preserving the browser's visual identity and core product principles.
+
+The implementation should prioritize:
+
+- Keyboard and mouse interaction.
+- Desktop window and display management.
+- Efficient memory and CPU usage.
+- Windows-compatible privacy and security mechanisms.
+- Appropriate support for different display sizes and scaling settings.
+
+11.3 Cross-Platform Consistency
+
+Both versions must preserve the same fundamental requirements:
+
+- Privacy-first architecture.
+- Performance-conscious implementation.
+- Mandatory content protection.
+- Advertisement-free product identity.
+- Consistent visual language.
+- Transparent user-facing behavior.
+
+Platform-specific differences must be documented and justified by technical requirements.
+
+11.4 Hardware Diversity
+
+The browser must be planned for a broad range of hardware capabilities, from resource-constrained devices to more capable systems.
+
+The product must not assume that every user has modern hardware or unlimited system resources.
+
+Testing plans must include representative low-resource, mid-range, and high-capability environments where suitable testing devices are available.
+
+11.5 Target User Groups
+
+ARABI BROWSER is intended for users who value:
+
+- Privacy and reduced tracking.
+- Efficient use of system resources.
+- Refined and consistent interface design.
+- Reliable everyday browsing.
+- Built-in ethical content protection.
+- A browser experience without commercial advertising.
+
+These characteristics define product priorities rather than restrict the browser to a narrow user category.
+
+11.6 Initial Platform Scope
+
+Android and Windows constitute the initial platform scope.
+
+Support for additional platforms must be considered separately through documented feasibility, architecture, maintenance, security, and resource evaluations.
+
+No additional platform is considered approved solely because the architecture may eventually support it.
+
 12. Product Experience Principles
 13. High-Level Product Capabilities
 14. Product Differentiation
