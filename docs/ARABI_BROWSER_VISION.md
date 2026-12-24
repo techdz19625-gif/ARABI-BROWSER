@@ -305,6 +305,79 @@ Each pillar must have documented validation criteria.
 Product claims related to privacy, performance, visual efficiency, protection effectiveness, and reliability must be supported by appropriate testing and evidence.
 
 7. Privacy-First Vision
+
+Privacy must be a foundational property of ARABI BROWSER, not an optional feature or a marketing claim.
+
+The browser must be designed to minimize the exposure, collection, processing, and retention of users' browsing information.
+
+7.1 Data Minimization
+
+ARABI BROWSER must collect and process only the information strictly necessary for its documented functionality.
+
+The browser must avoid unnecessary collection of:
+
+- Browsing history.
+- Search activity.
+- Visited website information.
+- Personal identifiers.
+- Device usage patterns.
+- Sensitive browsing-related metadata.
+
+Any necessary data processing must have a clearly documented purpose.
+
+7.2 Local-First Privacy
+
+Whenever technically practical, privacy-related operations should be performed locally on the user's device.
+
+The browser should minimize unnecessary communication with external servers and avoid sending browsing information to remote services unless essential to an explicitly documented feature.
+
+7.3 Tracking Protection
+
+The browser must provide built-in protection against known tracking technologies.
+
+Protection mechanisms should address:
+
+- Known tracking domains.
+- Third-party tracking requests.
+- Unnecessary cross-site tracking.
+- Common tracking techniques supported by the selected architecture.
+
+Protection lists and detection mechanisms must be maintainable and regularly reviewable.
+
+7.4 Private Browsing
+
+Private browsing must provide a clearly defined browsing session with reduced local data retention.
+
+Its behavior, limitations, and remaining traces must be documented transparently.
+
+Private browsing must not be presented as complete anonymity or as protection against every form of tracking.
+
+7.5 Transparent Data Practices
+
+Every feature that requires data collection, external communication, synchronization, or remote processing must have documented data-handling requirements.
+
+The project must clearly distinguish between:
+
+- Data stored locally.
+- Data transmitted externally.
+- Data required for optional services.
+- Data retained temporarily.
+- Data that is never collected.
+
+7.6 No Data Monetization
+
+ARABI BROWSER must not sell users' personal information or monetize browsing histories and behavioral profiles.
+
+Commercial sustainability must rely on transparent, privacy-respecting services rather than advertising-based tracking or personal-data exploitation.
+
+7.7 Privacy Validation
+
+Privacy-related claims must be supported by technical inspection and appropriate testing.
+
+Validation should examine network activity, local storage, data retention, third-party communications, and the behavior of privacy-related protections.
+
+No privacy guarantee may be published without sufficient technical evidence.
+
 8. Performance-First Vision
 9. Luxury Design Philosophy
 10. Ethical Browsing and Content Protection
